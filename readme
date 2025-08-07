@@ -1,0 +1,18 @@
+Community Event Registration
+Welcome! Please fill out this responsive registration form to sign up for our community event. It includes real-time validation to make your experience smooth and error-free.
+
+Form Fields:
+Full Name: Required. Must be at least 2 letters long and can only include letters and spaces.
+Email: Required. Must be a valid email address.
+Phone Number: Required. Must contain 10 to 15 digits.
+Age: Required. You must be 18 years or older to register.
+Event Type: Required. Please choose an event from the dropdown menu.
+Comments: Optional. You can share anything you'd like, up to 200 characters.
+Terms & Conditions: Required. Please check the box to confirm you agree.
+Live Demo: https://phoenix2102.github.io/regform/
+
+How to Register:
+Fill out all the required fields in the form.
+If you see any errors in red, fix them before submitting.
+Once everything looks good, click "Submit" to complete your registration.
+
